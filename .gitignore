@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+
+# Environment & Keys
+.env
+.env.local
+
+# Build output
+dist/
+build/
