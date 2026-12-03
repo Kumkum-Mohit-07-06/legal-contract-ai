@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+python-docx
+faiss-cpu
+numpy
+sentence-transformers

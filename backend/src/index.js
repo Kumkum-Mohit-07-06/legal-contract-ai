@@ -6,11 +6,6 @@ dotenv.config();
 import cookieParser from 'cookie-parser'
 import Authrouter from "./router/Authrouter.js"
 
-// webpush.setVapidDetails(
-//     "mailto:test@test.com",
-//     process.env.VAPID_PUBLIC_KEY,
-//     process.env.VAPID_PRIVATE_KEY
-// );
 
 const app = express();
 
